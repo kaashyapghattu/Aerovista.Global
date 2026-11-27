@@ -1,0 +1,6 @@
+{
+  "name": "AEROVISTA.GLOBAL",
+  "description": "Hyderabad-based aerial drone photography, videography, promotional reels, and creative visual storytelling studio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
